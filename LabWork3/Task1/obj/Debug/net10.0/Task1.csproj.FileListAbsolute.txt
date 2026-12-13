@@ -1,0 +1,16 @@
+C:\Project_Pyton\LabWork3\Task1\bin\Debug\net10.0\Task1.exe
+C:\Project_Pyton\LabWork3\Task1\bin\Debug\net10.0\Task1.deps.json
+C:\Project_Pyton\LabWork3\Task1\bin\Debug\net10.0\Task1.runtimeconfig.json
+C:\Project_Pyton\LabWork3\Task1\bin\Debug\net10.0\Task1.runtimeconfig.dev.json
+C:\Project_Pyton\LabWork3\Task1\bin\Debug\net10.0\Task1.dll
+C:\Project_Pyton\LabWork3\Task1\bin\Debug\net10.0\Task1.pdb
+C:\Project_Pyton\LabWork3\Task1\obj\Debug\net10.0\Task1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project_Pyton\LabWork3\Task1\obj\Debug\net10.0\Task1.AssemblyInfoInputs.cache
+C:\Project_Pyton\LabWork3\Task1\obj\Debug\net10.0\Task1.AssemblyInfo.cs
+C:\Project_Pyton\LabWork3\Task1\obj\Debug\net10.0\Task1.csproj.CoreCompileInputs.cache
+C:\Project_Pyton\LabWork3\Task1\obj\Debug\net10.0\Task1.dll
+C:\Project_Pyton\LabWork3\Task1\obj\Debug\net10.0\refint\Task1.dll
+C:\Project_Pyton\LabWork3\Task1\obj\Debug\net10.0\Task1.pdb
+C:\Project_Pyton\LabWork3\Task1\obj\Debug\net10.0\Task1.genruntimeconfig.cache
+C:\Project_Pyton\LabWork3\Task1\obj\Debug\net10.0\ref\Task1.dll
+C:\Project_Pyton\LabWork3\Task1\obj\Debug\net10.0\Task1.csproj.Up2Date
